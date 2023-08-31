@@ -1,18 +1,20 @@
 Results of the example problems provided in `cholla/examples`:  
-**Documented 1D tests:  **
+ 
+**Documented 1D tests:**
 - [[1D 123 test]]
 - [[1D Blast]]
 - [[1D Constant]]
 - [[1D Shu-Osher]]
 - [[1D Sod]]
-- [[Sound Wave]]
-- [[Square Wave]]
-- [[Stationary]]
-- [[Strong Shock]]
-- [[Test 3]]
-- [[Trac-Pen]]
-- [[Two Shocks]]  
-**Documented 2D tests:  **
+- [[1D Sound Wave]]
+- [[1D Square Wave]]
+- [[1D Stationary]]
+- [[1D Strong Shock]]
+- [[1D Test 3]]
+- [[1D Trac-Pen]]
+- [[1D Two Shocks]]  
+ 
+**Documented 2D tests:**
 - [[2D Constant]]
 - [[2D Gresho]]
 - [[2D Implosion]]
@@ -20,7 +22,8 @@ Results of the example problems provided in `cholla/examples`:
 - [[2D Noh]]
 - [[2D Sod]]
 - [[2D Sound Wave]]  
-**Documented 3D tests:  **
+ 
+**Documented 3D tests:**
 - [[3D Advecting Field Loop]]
 - [[3D Alfven Wave]]
 - [[3D Brio-Wu]]
@@ -38,7 +41,7 @@ Results of the example problems provided in `cholla/examples`:
 - [[3D Ryu-Jones 4d]]
 - [[3D Slow Magnetosonic]]
 - [[3D Sod]]
-- [[3D Sod 256]](higher resolution)
+- [[3D Sod 256]] (higher resolution)
 - [[3D Sound Wave]]
 - [[3D Spherical Overpressure]]
 - [[3D Uniform]]
