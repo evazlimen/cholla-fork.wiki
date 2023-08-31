@@ -1,6 +1,6 @@
-Results of the example problems provided in `cholla/examples`:
-Documented 1D tests:  
-- [123 test]()
+Results of the example problems provided in `cholla/examples`:  
+**Documented 1D tests:  **
+- [[123 test]]
 - [Blast]()
 - [Constant]()
 - [Blast]()
@@ -12,8 +12,8 @@ Documented 1D tests:
 - [Strong Shock]()
 - [Test 3]()
 - [Trac-Pen]()
-- [Two Shocks]()
-Documented 2D tests:  
+- [Two Shocks]()  
+**Documented 2D tests:  **
 - [Constant]()
 - [Gresho]()
 - [Implosion]()
@@ -21,7 +21,7 @@ Documented 2D tests:
 - [Noh]()
 - [Sod]()
 - [Sound Wave]()  
-Documented 3D tests:  
+**Documented 3D tests:  **
 - [Advecting Field Loop]()
 - [Alfven Wave]()
 - [Brio & Wu]()
