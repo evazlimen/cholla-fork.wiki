@@ -1,6 +1,6 @@
 Results of the example problems provided in `cholla/examples`:  
 **Documented 1D tests:  **
-- [[123 test]]
+- [[1D-123-test]]
 - [Blast]()
 - [Constant]()
 - [Blast]()
