@@ -1,45 +1,44 @@
 Results of the example problems provided in `cholla/examples`:  
 **Documented 1D tests:  **
 - [[1D 123 test]]
-- [Blast]()
-- [Constant]()
-- [Blast]()
-- [Shu-Osher]()
-- [Sod]()
-- [Sound Wave]()
-- [Square Wave]()
-- [Stationary]()
-- [Strong Shock]()
-- [Test 3]()
-- [Trac-Pen]()
-- [Two Shocks]()  
+- [[1D Blast]]
+- [[1D Constant]]
+- [[1D Shu-Osher]]
+- [[1D Sod]]
+- [[Sound Wave]]
+- [[Square Wave]]
+- [[Stationary]]
+- [[Strong Shock]]
+- [[Test 3]]
+- [[Trac-Pen]]
+- [[Two Shocks]]  
 **Documented 2D tests:  **
-- [Constant]()
-- [Gresho]()
-- [Implosion]()
-- [KH Discontinuous]()
-- [Noh]()
-- [Sod]()
-- [Sound Wave]()  
+- [[2D Constant]]
+- [[2D Gresho]]
+- [[2D Implosion]]
+- [[2D KH Discontinuous]]
+- [[2D Noh]]
+- [[2D Sod]]
+- [[2D Sound Wave]]  
 **Documented 3D tests:  **
-- [Advecting Field Loop]()
-- [Alfven Wave]()
-- [Brio & Wu]()
-- [Circularly Polarized Alfven Wave]()
-- [Constant]()
-- [Dai Woodward]()
-- [Einfeldt Strong Rarefaction]()
-- [Fast Magnetosonic]()
-- [KH Resolution Independent]()
-- [MHD Blast]()
-- [MHD Contact Wave]()
-- [Noh]()
-- [Orszag-Tang Vortex]()
-- [Ryu & Jones 1a]()
-- [Ryu & Jones 4d]()
-- [Slow Magnetosonic]()
-- [Sod]()
-- [Sod 256 (higher resolution)]()
-- [Sound Wave]()
-- [Spherical Overpressure]()
-- [Uniform]()
+- [[3D Advecting Field Loop]]
+- [[3D Alfven Wave]]
+- [[3D Brio-Wu]]
+- [[3D Circularly Polarized Alfven Wave]]
+- [[3D Constant]]
+- [[3D Dai-Woodward]]
+- [[3D Einfeldt Strong Rarefaction]]
+- [[3D Fast Magnetosonic]]
+- [[3D KH Resolution Independent]]
+- [[3D MHD Blast]]
+- [[3D MHD Contact Wave]]
+- [[3D Noh]]
+- [[3D Orszag-Tang Vortex]]
+- [[3D Ryu-Jones 1a]]
+- [[3D Ryu-Jones 4d]]
+- [[3D Slow Magnetosonic]]
+- [[3D Sod]]
+- [[3D Sod 256]](higher resolution)
+- [[3D Sound Wave]]
+- [[3D Spherical Overpressure]]
+- [[3D Uniform]]
