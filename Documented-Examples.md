@@ -19,6 +19,7 @@ Results of the example problems provided in `cholla/examples`:
 - [[2D Gresho]] -- Produces a stationary, time-independent vortex in which the centrifugal force is exactly balanced by pressure gradients. Parameters from [Liska & Wendroff (2003)](https://ui.adsabs.harvard.edu/abs/2003SJSC...25..995L/abstract).
 - [[2D Implosion]] -- Non grid-aligned converging shock problem. Parameters from [Liska & Wendroff (2003)](https://ui.adsabs.harvard.edu/abs/2003SJSC...25..995L/abstract).
 - [[2D KH Discontinuous]] -- Demonstrates formation of eddies and mixing due to shear flows. Initialized with a discontinuous boundary.
+- [[2D KH Resolution Independent]] -- Demonstrates formation of eddies and mixing due to shear flows. Mixing is independent of resolution.
 - [[2D Noh]] -- Initializes an infinitely strong circular shock extending from the origin. Parameters from [Liska & Wendroff (2003)](https://ui.adsabs.harvard.edu/abs/2003SJSC...25..995L/abstract).
 - [[2D Sod]] -- A 2D Riemann problem demonstrating the ability of a code to resolve shocks and contact discontinuities in a narrow region. From [Sod (1978)](https://ui.adsabs.harvard.edu/abs/1978JCoPh..27....1S/abstract).
 - [[2D Sound Wave]] -- Initializes a compression/rarefaction wave.
