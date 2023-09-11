@@ -48,6 +48,10 @@ Lower resolution solution:
 Higher resolution solution:  
 <img src="./images/2dkh_res_indres256_t2.png" alt="Solution with resolution 256x256x256. " width="1200" />  
 
-The solution does appear to be independent of resolution
+The solution does appear to be independent of resolution. We can also compare the time evolution of the density at the above resolutions. These were simulated until t = 5 to observe the breakdown of the nonlinear regime:   
 
+https://github.com/evazlimen/cholla-fork/assets/109487593/d28f9493-54c4-4439-a1f7-d209cb61c646
 
+https://github.com/evazlimen/cholla-fork/assets/109487593/67d1bb8f-fe93-4706-8f4a-56d796cf79ee  
+
+The evolutions are almost identical during the linear regime.
