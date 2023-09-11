@@ -15,9 +15,9 @@ ny=128
 # number of grid cells in the z dimension
 nz=128
 # final output time
-tout=5.0
+tout=3.0
 # time interval for output
-outstep=0.01
+outstep=3.0
 # value of gamma
 gamma=1.6666666666666667
 # name of initial conditions
@@ -39,6 +39,11 @@ zu_bcnd=1
 # path to output directory
 outdir=./
 ```
-Upon completion, you should obtain 501 output files. The initial and final densities (in code units) of a slice along the y-midplane is shown below. Note the differing scales of the colorbars. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
-<img src="./images/kh_res_ind_density_xz.png" alt="Two 2D histograms side by side, showing density of cells in the z direction vs cells in x direction. The leftmost is the initial density plot with a constant density in x and nonconstant in z. The center region, from roughly z = 30 to z= 70, has a density of 100 while the remaining regions have a density of 1.0. There is a small gradient over around 5 cells on either side of the high density region where the density decreases The rightmost plot is the final density plot at t = 5.00 with a nonconstant density in both x and z. The low and high density fluids have partially mixed, forming eddies, and creating a pattern resembling 3 sideways Vs pointing towards the right. The Vs are fuzzy and discontinous. There is an area of much higher density around the z midplane and x =  80." width="1200" />  
-We see that eddies have formed as a result. The mixing is highly symmetrical and forms a repeating pattern.
+Upon completion, you should obtain two output files. The initial and final densities and pressure for two different resolutions (in code units) of a slice along the y-midplane is shown below. Default resolution (128x128x128) is compared to a high-res version (256x256x256). Note the differing scales of the colorbars. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
+Initial conditions:
+<img src="./images/3dkh_res_indinitial_conditions.png" alt="Initial density and pressure for a resolution of 256x256x256. " width="1200" />  
+Lower resolution solution:  
+<img src="./images/3dkh_res_indres128_t3.png" alt="Solution with resolution 128x128x128. " width="1200" />  
+Higher resolution solution:  
+<img src="./images/3dkh_res_indres256_t3.png" alt="Solution with resolution 256x256x256. " width="1200" />  
+We see that eddies have formed as a result. The mixing is highly symmetrical and forms a repeating pattern. Notably, mixing is independent of resolution: while higher resolution provides smoother density and pressure gradients, it does not impact the level of mixing. 
