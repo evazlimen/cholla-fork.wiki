@@ -32,20 +32,22 @@ zlen=1.0
 # type of boundary conditions
 xl_bcnd=1
 xu_bcnd=1
-yl_bcnd=3
-yu_bcnd=3
-zl_bcnd=1
-zu_bcnd=1
+yl_bcnd=1
+yu_bcnd=1
+zl_bcnd=0
+zu_bcnd=0
 # path to output directory
 outdir=./
 ```
 
-Upon completion, you should obtain 201 output files. The initial and final density and pressure (in code units) is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
-Density:  
-<img src="./images/2dkh_res_ind_density_xy.png" width="1200" />  
-Pressure:  
-<img src="./images/2dkh_res_ind_pressure_xy.png" width="1200" />  
+Upon completion, you should obtain 201 output files. The initial and final densities and pressure for two different resolutions (in code units) of a slice along the y-midplane is shown below. Default resolution (128x128) is compared to a high-res version (256x256). Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
+Initial conditions:
+<img src="./images/2dkh_res_indinitial_conditions.png" alt="Initial density and pressure for a resolution of 256x256x256. " width="1200" />  
+Lower resolution solution:  
+<img src="./images/2dkh_res_indres128_t2.png" alt="Solution with resolution 128x128x128. " width="1200" />  
+Higher resolution solution:  
+<img src="./images/2dkh_res_indres256_t2.png" alt="Solution with resolution 256x256x256. " width="1200" />  
 
-This does not match the solution for the 3D example! It appears the initial conditions are not being set correctly. Also, the parameter file includes boundaries for the z direction, and the boundaries in the y direction are different than those in the 3D KH resolution independent test. 
+The solution does appear to be independent of resolution
 
 
