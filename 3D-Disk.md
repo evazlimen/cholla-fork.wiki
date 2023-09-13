@@ -1,4 +1,4 @@
-# 3D Disk: Currently broken (initiallized incorrectly)
+# 3D Disk: Currently broken (initialized incorrectly)
 This models the Milky Way's stellar disk. Gamma is set to 1.666666667. Full initial conditions can be found in `cholla/src/model/disk_ICs.cpp`under `Disk_3D()` (Which has ICs for several different profiles hard coded in...). This test is performed with the disk build (`cholla/builds/make.type.disk`).  
 
 ## Parameter file: (`cholla/examples/3D/Disk.txt`)
