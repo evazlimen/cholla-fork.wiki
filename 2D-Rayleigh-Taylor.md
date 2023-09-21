@@ -1,5 +1,12 @@
-# 2D Rayleigh-Taylor Test: Currently broken (issue with ICs/static grav)
-This test demonstrates the mixing resulting from a dense fluid placed on top of a less dense fluid. The bottom half of the grid is given of density of 1.0 while the top has a value of 2.0. Y velocities across the grid are set as a small pertubation tapering off from the center. For both halves, pressure is initialized as decreasing with increasing y position. Gamma is set to 1.4. This test is performed with the static gravity build (`cholla/builds/make.type.static_grav`). Results were found to be the same with the gravity build.  Full initial conditions can be found in `cholla/src/grid/initial_conditions.cpp`under `Rayleigh_Taylor()`. 
+# 2D Rayleigh-Taylor Test: 
+This test demonstrates the mixing resulting from a dense fluid placed on top of a less dense fluid. The bottom half of the grid is given of density of 1.0 while the top has a value of 2.0. Y velocities across the grid are set as a small pertubation tapering off from the center. For both halves, pressure is initialized as decreasing with increasing y position. Gamma is set to 1.4. This test is performed with the static gravity build (`cholla/builds/make.type.static_grav`).
+For static gravity to work, you must add the following lines to `src/gravity/static_grav.h` under the function `inline __device__ void calc_g_2D()`:
+```
+*gx = 0;
+*gy = -1;
+```
+Any other values assigned to *gx and *gy should be commented out.
+Full initial conditions can be found in `cholla/src/grid/initial_conditions.cpp`under `Rayleigh_Taylor()`. 
 
 ## Parameter file: (`cholla/examples/2D/Rayleigh_Taylor.txt`)
 ```
@@ -40,13 +47,13 @@ zu_bcnd=0
 outdir=./
 ```
 
-Upon completion, you should obtain 101 output files. The initial and final density and pressure (in code units) is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
+Upon completion, you should obtain 101 output files. The initial, intermediate, and final density and pressure (in code units) is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
 <img src="./images/2drayleigh-taylor_gravity_density_xy.png" width="800" />  
 <img src="./images/2drayleigh-taylor_gravity_pressure_xy.png" width="800" />  
 
-This does not match the solution from Liska and Wendroff (2003)!
+This is comparable to the solution from Liska and Wendroff (2003):
 <img src="./images/liska203-rayleigh-taylor.png" width="800" />  
 
-Mixing has barely occured in the Cholla solution. Attempts to increase the simulation runtime have so far been unsuccessful in producing a solution similar to the above example. Both the gravity and hydro builds produce the same results.
+We can see an evolution of the mixing:
 
 
