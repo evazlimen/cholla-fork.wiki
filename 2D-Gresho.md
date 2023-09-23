@@ -1,7 +1,8 @@
-# 2D Gresho Vortex
-This test is used to test accuracy, conservation of angular momentum, and symmetry. It produces a stationary, time-independent vortex in which the centrifugal force is exactly balanced by pressure gradients. Parameters from Liska and Wendroff 2003. A vortex is centered at the origin, with density set to 1.0 everywhere. Gamma is set to 1.4. Full initial conditions can be found in `cholla/src/grid/initial_conditions.cpp`under `Gresho()`.This test is performed with the default hydro build (`cholla/builds/make.type.hydro`).  
+# 2D Gresho Vortex: Currently broken
+This test is used to test accuracy, conservation of angular momentum, and symmetry. It produces a stationary, time-independent vortex in which the centrifugal force is exactly balanced by pressure gradients. Parameters from Liska and Wendroff 2003. A vortex is centered at the origin, with density set to 1.0 everywhere. Gamma is set to 1.4. Full initial conditions can be found in `cholla/src/grid/initial_conditions.cpp`under `Gresho()`.This test is performed with the static gravity build (`cholla/builds/make.type.static_grav`).  
 
-## Parameter file: (`cholla/examples/2D/Gresho.txt`)
+## Parameter file: (`cholla/examples/2D/Gresho.txt`)- for dev branch  
+On main you will need to comment/uncomment appropriate accelerations in `src/gravity/static_grav.h`  
 ```
 #
 # Parameter File for the 2D Gresho vortex test.
@@ -22,6 +23,8 @@ outstep=0.05
 gamma=1.4
 # name of initial conditions
 init=Gresho
+# static gravity flag
+custom_grav=1
 # domain properties
 xmin=-0.5
 ymin=-0.5
@@ -41,18 +44,18 @@ outdir=./
 ```
 Upon completion, you should obtain 61 output files. The initial and final densities and pressures (in code units) is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
 Density:  
-<img src="./images/2dgresho_density_xy.png" width="1200" />  
+<img src="./images/2dgresho_brokendensity_xy.png" width="1200" />  
 Pressure:  
-<img src="./images/2dgresho_pressure_xy.png" width="1200" />  
+<img src="./images/2dgresho_brokenpressure_xy.png" width="1200" />  
 
-An evolution of the pressure at 10 fps is shown below:  
+An evolution of the pressure with density contours at 10 fps is shown below:  
 
-https://github.com/evazlimen/cholla-example-tests/assets/109487593/d5d1b114-c043-4ab3-a002-6acd616714ae
+
 
 Final pressure and magnitude of velocity of the upper right corner is shown below:
-<img src="./images/2dgresho_pressure_v_xy.png" width="1200" />  
+<img src="./images/2dgresho_brokenpressure_v_xy.png" width="1200" />  
 
 We can compare final pressure and magnitude of velocity to Multiphase Flow with Interphase eXchanges (MFiX) [test manual](https://mfix.netl.doe.gov/doc/vvuq-manual/main/html/fluid/fld-04.html):
 <img src="./images/gresho_mfix.png" width="1200" />  
 
-While the velocity plot is in agreement, the pressure at the center of the vortex computed by Cholla is higher than that of MFiX.  
+This is very different from the Cholla solution.  

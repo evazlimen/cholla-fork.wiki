@@ -1,14 +1,8 @@
 # 2D Rayleigh-Taylor Test: 
 This test demonstrates the mixing resulting from a dense fluid placed on top of a less dense fluid. The bottom half of the grid is given of density of 1.0 while the top has a value of 2.0. Y velocities across the grid are set as a small pertubation tapering off from the center. For both halves, pressure is initialized as decreasing with increasing y position. Gamma is set to 1.4. This test is performed with the static gravity build (`cholla/builds/make.type.static_grav`).
-For static gravity to work, you must add the following lines to `src/gravity/static_grav.h` under the function `inline __device__ void calc_g_2D()`:
-```
-*gx = 0;
-*gy = -1;
-```
-Any other values assigned to *gx and *gy should be commented out.
 Full initial conditions can be found in `cholla/src/grid/initial_conditions.cpp`under `Rayleigh_Taylor()`. 
 
-## Parameter file: (`cholla/examples/2D/Rayleigh_Taylor.txt`)
+## Parameter file: (`cholla/examples/2D/Rayleigh_Taylor.txt`): for dev branch
 ```
 #
 # Parameter File for the 2D Rayleigh-Taylor test.
@@ -29,6 +23,8 @@ outstep=0.05
 gamma=1.4
 # name of initial conditions
 init=Rayleigh_Taylor
+#static gravity flag
+custom_grav=2
 # domain properties
 xmin=0.0
 ymin=0.0
@@ -46,7 +42,14 @@ zu_bcnd=0
 # path to output directory
 outdir=./
 ```
-
+To run on main:
+You must add the following lines to `src/gravity/static_grav.h` under the function `inline __device__ void calc_g_2D()`:
+```
+*gx = 0;
+*gy = -1;
+```
+Any other values assigned to *gx and *gy should be commented out.  
+  
 Upon completion, you should obtain 101 output files. The initial, intermediate, and final density and pressure (in code units) is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
 <img src="./images/2drayleigh-taylor_gravity_density_xy.png" width="800" />  
 <img src="./images/2drayleigh-taylor_gravity_pressure_xy.png" width="800" />  
