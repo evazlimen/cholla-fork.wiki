@@ -50,9 +50,7 @@ Pressure:
 
 An evolution of the pressure with density contours at 10 fps is shown below:  
 
-
-Uploading gresho-pressure.mp4…
-
+https://github.com/evazlimen/cholla-fork/assets/109487593/314eafca-b2b0-450c-a3b9-bc99e03f4295
 
 Final pressure and magnitude of velocity of the upper right corner is shown below:
 <img src="./images/2dgresho_brokenpressure_v_xy.png" width="1200" />  
