@@ -41,6 +41,8 @@ zu_bcnd=3
 # path to output directory
 outdir=./
 ```
-While the parameter file claims to be for a 2D disk in keplerian rotation (custom_grav = 3), the initial condition Disk_2D matches the ICs of custom_grav = 4. 
+While the parameter file claims to be for a 2D disk in keplerian rotation (custom_grav = 3), the initial condition Disk_2D matches the ICs of custom_grav = 4.   
+  
 Upon completion, you should obtain 501 output files. However, after the first ~90 snaps, I get the error: Thread crashed in final update. -nan -nan -nan. The simulation continues to run and output but with incomplete data. An (incomplete) evolution of the density is shown below. Examples of how to plot projections and slices can be found in `cholla/python_scripts/Projection_Slice_Tutorial.ipynb`.  
 
+https://github.com/evazlimen/cholla-fork/assets/109487593/16acb987-9c74-4267-bdb1-3fb31b1ac57a
